@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>calibration_launch</name>
+  <version>0.1.0</version>
+  <description>Launch files for RML63-B hand-eye calibration</description>
+  <maintainer email="user@todo.todo">user</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>rm_bringup</exec_depend>
+  <exec_depend>orbbec_camera</exec_depend>
+  <exec_depend>charuco_detector</exec_depend>
+  <exec_depend>easy_handeye2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

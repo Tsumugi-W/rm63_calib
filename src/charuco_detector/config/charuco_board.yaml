@@ -1,0 +1,19 @@
+charuco_detector:
+  ros__parameters:
+    # ChArUco board: 5x7, DICT_5X5_250, square=30mm, marker=22mm
+    squares_x: 5
+    squares_y: 7
+    square_length: 0.030
+    marker_length: 0.022
+    dictionary_id: "DICT_5X5_250"
+
+    # Orbbec Gemini 330 topics
+    image_topic: "/camera/color/image_raw"
+    camera_info_topic: "/camera/color/camera_info"
+
+    # TF frames
+    camera_frame: ""
+    board_frame: "charuco_board"
+
+    # Minimum markers for pose estimation
+    min_markers: 4
