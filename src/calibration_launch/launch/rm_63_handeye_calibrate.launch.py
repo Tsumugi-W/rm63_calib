@@ -31,10 +31,6 @@ def generate_launch_description():
         launch_arguments={
             'camera_name': 'camera',
             'enable_color': 'true',
-            'enable_depth': 'false',
-            'color_width': '640',
-            'color_height': '480',
-            'color_fps': '30',
         }.items()
     )
 
